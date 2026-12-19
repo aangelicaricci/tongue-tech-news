@@ -172,10 +172,6 @@ Il deployment è collegato al repository GitHub e utilizza:
 - Publish directory: `dist`
 - Branch: `main`
 
-## Autrice
-
-Progetto realizzato nell'ambito del percorso formativo **JavaScript Advanced**.
-
 ## Licenza
 
-Progetto sviluppato a scopo didattico.
+Progetto sviluppato a scopo didattico, realizzato nell'ambito del percorso formativo **JavaScript Advanced**.
