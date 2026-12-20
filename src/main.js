@@ -76,7 +76,7 @@ const loadNews = async (append = false) => {
 
     // Aggiorna il pulsante
     if (state.hasMore) {
-      updateButton("Carica altre notizie ↓", false);
+      updateButton("Load more ↓", false);
     } else {
       updateButton("Nessun'altra notizia", true);
     }
